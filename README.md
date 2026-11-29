@@ -59,6 +59,13 @@ Pedal requests are welcome too.
 
 ## License
 
-UltraRig is free for **personal, non-commercial use** under the [PolyForm Noncommercial License 1.0.0](LICENSE.md): you may not sell the
-firmware or pedals with it installed. It comes **with no warranty of any kind**; installing a non-official firmware may void your warranty.
-Third-party components keep their own licenses: see [NOTICE.md](NOTICE.md). The source code is not published at this time.
+UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
+or pedals with it installed, and you may not distribute modified versions or build new works from the installer, the firmware, the control
+page or UltraRig Editor. Two things are allowed on top of that:
+
+1. Anyone may share exact, unmodified copies of the official packages from the [releases page](../../releases), together with LICENSE.md and NOTICE.md.
+2. You may modify your own copy only to diagnose or fix a problem on your own pedal, for personal use, without distributing it. Please report the fix instead.
+
+Versions up to alpha 11 were released under the PolyForm Noncommercial License 1.0.0 and keep it. UltraRig comes **with no warranty of any
+kind**; installing a non-official firmware may void your warranty. Third-party components keep their own licenses: see [NOTICE.md](NOTICE.md).
+The source code is not published.

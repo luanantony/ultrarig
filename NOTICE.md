@@ -22,9 +22,15 @@ El paquete **no contiene** firmware, software, capturas ni respuestas al impulso
 
 ## Licencia de UltraRig
 
-Copyright (c) 2026 Manuel Aguirre. El instalador, el firmware y la web de UltraRig se distribuyen bajo la **PolyForm Noncommercial License 1.0.0** (texto completo en
-`LICENSE.md`): uso no comercial; está prohibido vender el firmware o pedales con el firmware instalado. Se entregan **sin garantía de ningún tipo**. Los componentes de terceros
-que van dentro de los binarios conservan sus propias licencias (abajo): la PolyForm no las reemplaza ni las restringe.
+Copyright (c) 2026 Manuel Aguirre. El instalador, el firmware y la web de UltraRig se distribuyen bajo la **PolyForm Strict License 1.0.0** (texto completo en
+`LICENSE.md`). Permite el uso no comercial, pero no permite distribuir el software ni hacer cambios u obras basadas en el programa. Está prohibido vender el firmware o pedales con el firmware instalado.
+
+Se permiten estas dos cosas:
+
+1. Cualquier persona puede compartir gratis copias exactas y sin modificar de los paquetes oficiales de UltraRig publicados en https://github.com/manuaguirre9/ultrarig/releases, junto con LICENSE.md y NOTICE.md.
+2. Usted puede modificar su propia copia solo para diagnosticar o arreglar un problema en su propio pedal, para uso personal y sin distribuir la copia modificada. En su lugar, informe la solución al autor.
+
+Las versiones hasta la alfa 11 inclusive se publicaron bajo PolyForm Noncommercial 1.0.0 y conservan esa licencia. UltraRig se entrega **sin garantía de ningún tipo**. Los componentes de terceros que van dentro de los binarios conservan sus propias licencias (abajo): la PolyForm no las reemplaza ni las restringe.
 
 ## Componentes de terceros incluidos
 
