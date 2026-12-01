@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Woodwind Stage & Studio Routing Guide (Clarinet, Oboe & Bassoon)](docs/WOODWIND-CLARINET-OBOE-MIC-ROUTING.md): Key-hole vs. bell miking rules, Rumberger barrel-pickup IR conditioning, 1.7–3.2 kHz reed smoothing, key-pad de-clicking, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
