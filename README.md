@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Supro Thunderbolt S6420 / Dual Tone (`1x15` Blues-Rock & Led Zeppelin I) Routing Guide](docs/SUPRO-THUNDERBOLT-S6420-ROUTING.md): 5U4GB tube rectifier sag, 1x15 Jensen C15N open-back IR voicing, Telecaster + Tone Bender MkII pairing, humbucker low-end control, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
