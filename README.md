@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Shoegaze Pre-Fuzz Reverse Reverb & Glide-Guitar Routing Guide](docs/SHOEGAZE-REVERSE-REVERB-GLIDE.md): Pre-dirt Reverse/Gated reverb ahead of Big Muff/Tone Bender/JCM800 walls, 220 Hz Wet HPF mud guard, 45–100% wash mixing, 4 MBV/Slowdive/Nugaze scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
