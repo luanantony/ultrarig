@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [DigiTech Whammy / Polyphonic Pitch-Bend & Drop-Tune Routing Guide](docs/WHAMMY-PITCH-TRACKING-ROUTING.md): First-in-chain clean tracking rules, Classic Mono vs. Polyphonic Chord modes, Cab IR anti-aliasing on +2 Oct screams, 4 scenes, and Tank-G/Black Box expression setups.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
