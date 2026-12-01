@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Laney TI100 / GH100L & Dallas Rangemaster Treble Booster Routing Guide](docs/LANEY-TI100-TONY-IOMMI-ROUTING.md): Rangemaster pre-clip 180 Hz cut & 1.8 kHz boost paired with post-boost amp Bass rebuild (62–74%), HH/G12H-30 IRs, 4 Sabbath/Opeth scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
