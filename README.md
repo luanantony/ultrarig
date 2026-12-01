@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Tsugaru Shamisen (`Bachi` Skin Slap & *Sawari* Buzz) Routing Guide](docs/SHAMISEN-TSUGARU-PERCUSSIVE-ROUTING.md): Two-stage dynamics (3 ms peak limiter + slow 2:1 opto for sawari tails), 145–195 Hz dou box notches, U47/KM184 IRs, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
