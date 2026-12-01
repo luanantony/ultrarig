@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Hindustani Tabla (*Bayan* Bass + *Dayan* Treble) Dual-Mic Routing Guide](docs/TABLA-BAYAN-DAYAN-MIC-ROUTING.md): Bayan (48 Hz HPF / 2.2 kHz LPF) vs. Dayan (185 Hz HPF / 4.2 kHz dynamic slap trim) crosstalk isolation, polarity checks, 250 Hz single-mic crossover, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
