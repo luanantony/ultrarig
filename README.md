@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Marshall Silver Jubilee 2555 / Diode-Clipped Crunch Routing Guide](docs/MARSHALL-SILVER-JUBILEE-2555-ROUTING.md): Input Gain/Lead Master/Rhythm Clip staging, dark-British EQ balancing (Treble/Pres boost), V30 vs. G12T-75 speaker IRs, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
