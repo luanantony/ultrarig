@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Electroacoustic Harp Guitar (Main Neck + Sub-Bass & Super-Treble) Routing Guide](docs/STEEL-STRING-HARP-GUITAR-ROUTING.md): Dual-zone sub-bass/neck separation, dual Helmholtz cavity feedback notches, 175 Hz crossover reverb isolation, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
