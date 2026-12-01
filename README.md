@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Mesa/Boogie Dual Rectifier & Oversized 4x12 Routing Guide](docs/MESA-DUAL-RECTIFIER-ROUTING.md): Orange Vintage vs. Red Modern zero-NFB power roar, 5U4G Tube vs. Silicon Diode rectification, Bold/Spongy Variac sag, TS9 tightening, and Grunge/Metalcore scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
