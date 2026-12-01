@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Blues Harmonica (`Green Bullet 520DX` + Tweed Bassman) Distortion Routing Guide](docs/HARMONICA-BULLET-MIC-TWEED-ROUTING.md): Cupped-hand bullet mic physics, pre-amp LPF 4.8 kHz & feedback notches, SM57 bullet-curve EQ, 1959 Tweed Bassman 4x10 Jensen P10R IRs, 115 ms slapback, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
