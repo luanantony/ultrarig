@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Steel-String Dreadnought & Jumbo Acoustic Routing Guide](docs/STEEL-STRING-DREADNOUGHT-ROUTING.md): Helmholtz feedback notch filtration (95-145 Hz), Neumann KM184 / Royer R-121 studio mic IRs, DADGAD percussive wrist-thump limiting, and bluegrass/arena acoustic scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
