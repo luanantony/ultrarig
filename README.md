@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Irish Flute, Bansuri & Tin Whistle Microphone Routing Guide](docs/TIN-WHISTLE-IRISH-FLUTE-MIC-ROUTING.md): 210–260 Hz embouchure wind-blast HPFs, 2nd-octave dynamic shrillness control (3.0–4.6 kHz), Coles 4038/15 ips breath smoothing, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
