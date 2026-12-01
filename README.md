@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Deluxe Memory Man BBD Analog Delay & Modulation Guide](docs/DELUXE-MEMORY-MAN-BBD-DELAY.md): MN3005 compander saturation, clock-modulated Chorus/Vibrato repeats, 3 kHz anti-aliasing roll-off, pre-amp vs. post-cab routing, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
