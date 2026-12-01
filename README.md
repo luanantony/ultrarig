@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [3-Band Multiband Compressor Guide for Extended-Range Bass & Guitar](docs/MULTIBAND-COMP-EXTENDED-RANGE.md): Linkwitz-Riley 24 dB/oct 3-band crossover eliminating low-end pumping, independent attack/release ballistics, post-cab palm-mute chug control, and 5-string slap/7-string djent scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
