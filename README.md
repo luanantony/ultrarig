@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Brass & Saxophone (Clip-On Mic & Live FX) Routing Guide](docs/BRASS-SAX-MIC-ROUTING.md): Wind-blast & key-clack filtering, bell-honk de-harshing (1.8-3.8 kHz), RCA/Coles Ribbon mic IR convolution, and Miles Davis Wah / Brecker Harmonizer scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
