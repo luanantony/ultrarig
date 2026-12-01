@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Peavey 5150 / EVH Block Letter High-Gain Routing Guide](docs/PEAVEY-5150-ROUTING.md): 5-stage 12AX7 cascade, cold-biased 6L6GC crossover bite, Resonance/Presence NFB power controls, OD808 front-end boosting, and Fredman V30 IR metal scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
