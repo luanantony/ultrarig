@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Australian Didgeridoo & Formant Drone Microphone Routing Guide](docs/DIDGERIDOO-OVERTONE-DRONE-MIC.md): 46 Hz wind-blast guard, 2-band drone-vs-toot dynamics, mandatory 240 Hz Wet-HPF dub echo rule, 4 tribal/cinematic scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
