@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Koto & Guzheng Electroacoustic Multi-Pickup Routing Guide](docs/KOTO-GUZHENG-ELECTROACOUSTIC.md): Multi-transducer phase/delay alignment, paulownia box-resonance notches, plectrum de-click dynamics, 4 curated scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
