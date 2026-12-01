@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Baroque Lute, Archlute & Theorbo Electroacoustic Routing Guide](docs/LUTE-THEORBO-BAROQUE-ROUTING.md): Low-noise preamp staging for bare-finger plucks, 2-band Theorbo diapason balancing (<180 Hz vs. treble), 155–195 Hz bowl notches, Schoeps/U47 chamber IRs, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
