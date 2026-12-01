@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Engl Savage 120 MkII (Ch1–Ch4 + Rough/Smooth & Contour) Routing Guide](docs/ENGL-SAVAGE-120-ROUGH-SMOOTH-ROUTING.md): 4-channel Ch1–Ch4 voicing, Rough vs. Smooth presence & Contour switches, KT88 Depth Boost headroom, Engl Pro V30 IR blends, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
