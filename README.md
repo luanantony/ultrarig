@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Nyckelharpa (Swedish Keyed Fiddle & Sympathetic Strings) Routing Guide](docs/NYCKELHARPA-KEYED-FIDDLE-ROUTING.md): Sympathetic 12-string shimmer preservation (zero-gate rule), wooden tangent key-click taming, Coles 4038/KM184 IR blends, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
