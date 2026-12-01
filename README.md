@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Irish Bouzouki & Viola Braguesa Electroacoustic Routing Guide](docs/BOUZOUKI-VIOLA-BRAGUESA-ROUTING.md): GDAD/GDAE & Minho octave-pair dynamic balancing (220 Hz crossover), flat-back cavity notch filtration (160-230 Hz), KM184 studio IRs, and Planxty/Folk-Rock scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
