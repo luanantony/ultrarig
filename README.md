@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Optical & Bi-Phase Analog Phaser Modeling Guide (Phase 90, Small Stone & Mu-Tron)](docs/OPTICAL-BI-PHASE-MODELING.md): 4/6/8/12-stage All-Pass Filter notch physics, JFET vs. optical LDR photocells, Small Stone Color feedback, Dual-LFO Bi-Phase stereo routing, and Van Halen/Pink Floyd scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
