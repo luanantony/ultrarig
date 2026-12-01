@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Boss HM-2 "Swedish Chainsaw" & Parallel Blend Routing Guide](docs/BOSS-HM2-CHAINSAW-BLEND-ROUTING.md): Dual-gyrator 85 Hz + 1.05 kHz resonance, parallel 5150/JCM800 + HM-2 phase-aligned blending, 1960A G12T-75/V30 IRs, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
