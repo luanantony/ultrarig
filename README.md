@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Boss CE-1 Chorus Ensemble (Preamp Crunch + Split Dual-Amp) Routing Guide](docs/BOSS-CE1-ANALOG-PREAMP-CHORUS.md): Always-on High-mode preamp saturation, 50 kΩ warm Strat loading, Dry/Wet MN3002 dual-amp L/R splitting, Chorus vs. Vibrato, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
