@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Harp Guitar & Sub-Bass Multi-Neck Electroacoustic Routing Guide](docs/HARP-GUITAR-ROUTING.md): Dual-channel 150 Hz crossover anti-pumping dynamics, 32 Hz C1 sub-bass preservation, hollow arm feedback notching, and Michael Hedges / Andy McKee scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
