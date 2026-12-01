@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Hiwatt DR103 Custom 100 (Partridge Transformers & Pedal Platform) Guide](docs/HIWATT-DR103-CUSTOM-CLEAN-PEDAL-PLATFORM.md): Linked Normal/Brilliant channel blending, ultra-linear clean headroom for Big Muff/Fuzz/Echorec pedals, Fane Crescendo 4x12 IRs, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
