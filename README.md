@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Stereo Doubler, Haas Effect (`12–28 ms`) & Mono-Safe ADT Routing Guide](docs/STEREO-HAAS-ADT-DOUBLER-WIDTH.md): Single-guitarist artificial double tracking, ±2 ms wobble + dual-cab IR anti-comb-filtering, 150 Hz delayed-side HPF, 4 scenes, and Tank-G/Black Box workflows.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
