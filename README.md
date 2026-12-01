@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Orange Rockerverb & OR120 British High-Gain Routing Guide](docs/ORANGE-ROCKERVERB-OR120-ROUTING.md): 6-position FAC coupling capacitor switch, active Baxandall EQ (OR120), 4-stage Rockerverb Dirty cascade, PPC412 Baltic birch IRs, and stoner/doom/modern dirt scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
