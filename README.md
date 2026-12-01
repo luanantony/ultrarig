@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Rosewood Marimba & Jazz Vibraphone Mallet Percussion Routing Guide](docs/MARIMBA-VIBRAPHONE-MALLET-ROUTING.md): Top-vs-resonator 180° polarity alignment, ±65% stereo width pan rules, mallet-impact dynamic smoothing, motor-fan harmonic tremolo, Coles 4038/KM184 IRs, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
