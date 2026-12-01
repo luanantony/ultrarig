@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Ducking Delay & Sidechain-Gated Reverb Routing Guide](docs/STEREO-PING-PONG-REVERB-DUCKING.md): Parallel 100%-wet aux ducking keyed from dry post-cab guitar, attack/release calibration, wet-bus HPF/LPF filtering, 4 scenes, and Tank-G/Black Box workflows.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
