@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Stereo Wet/Dry/Wet (3-Way Matrix) Routing Guide](docs/STEREO-WET-DRY-WET-MATRIX.md): Center dry core + Kill-Dry L/R lateral wet wings, ±8 cents Haas pitch widening, 210 Hz wing HPF, 4 scenes, and Tank-G/Black Box hybrid W/D/W setups.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
