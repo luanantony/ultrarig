@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Bandoneón & Concertina Dual-End (Left/Right) Tango Routing Guide](docs/BANDONEON-CONCERTINA-TANGO-ROUTING.md): Left/Right end-plate isolation (±20% pan), valve-clack & reed-harshness smoothing (3.8 kHz), Coles 4038/U47 IR blends, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
