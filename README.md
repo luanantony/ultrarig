@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Diezel VH4 & Herbert 4-Channel German High-Gain Routing Guide](docs/DIEZEL-VH4-ROUTING.md): 4-channel preamp cascade, internal Channel 3 Drop-tuning tightness, Herbert Mid-Cut parallel notch, KT77/EL34 high-headroom power stage, and Tool/modern metal scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
