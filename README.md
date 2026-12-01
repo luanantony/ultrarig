@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Guitar Input Impedance, Active Buffers & Fuzz-Face Loading Guide](docs/BUFFER-IMPEDANCE-FUZZ-LOADING.md): Electrical Z-loading (22 kΩ Fuzz Face vs. 1 MΩ Hi-Z vs. 10 MΩ Piezo), coiled-cable capacitance shaping, volume-knob cleanup curves, 4 scenes, and Tank-G/Black Box buffer rules.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
