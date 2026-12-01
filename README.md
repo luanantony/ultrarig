@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [ProCo RAT (`LM308` Slew-Rate) & Reverse Filter Routing Guide](docs/PROCO-RAT-LM308-FILTER-ROUTING.md): LM308 slew-rate rounding, reverse passive Filter calibration, Scofield low-gain push vs. Gilmour/Doom high-gain chains, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
