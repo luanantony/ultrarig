@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Carvin Legacy VL100 / Steve Vai Warm EL34 Lead Routing Guide](docs/CARVIN-LEGACY-VL100-ROUTING.md): Dark-British EL34 tone-stack calibration (Treble/Pres boost), Keeley-DS-1 pre-boost pairing, V30 SM57 cab IRs, dual stereo delays, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
