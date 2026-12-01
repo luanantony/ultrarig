@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Mid/Side (`M/S`) Stereo Widening & Direct-Mix Mastering Guide](docs/MID-SIDE-STEREO-WIDENING-MASTERING.md): Elliptical mono-maker (165–240 Hz Side HPF), unlinked M/S compression, Side shimmer shelves, > +0.35 phase-correlation targets, 4 scenes, and USB finishing tips.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
