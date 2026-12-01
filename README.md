@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Intelligent 2-Voice Diatonic Harmonizer & Dual Delay Guide](docs/DUAL-DIATONIC-HARMONIZER.md): Low-latency YIN pitch tracking, dynamic key/scale quantization (Major, Harmonic Minor, Dorian, Mixolydian), Humanize micro-delay separation, and Thin Lizzy/Queen/Yngwie scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Noncommercial License 1.0.0](LICENSE.md): you may not sell the
