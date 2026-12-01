@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Multi-Mic Cab IR Blending & Sub-Millisecond Phase Alignment Guide](docs/SHURE-SM57-ROYER-R121-PHASE-ALIGNMENT.md): Time-of-flight comb-filtering prevention, MPT vs. raw IRs, SM57 + R121 & Fredman 45° blending, 4 scenes, and single-slot Tank-G/Black Box `.wav` bake workflows.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
