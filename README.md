@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Dynamic Multi-Band Palm-Mute Thump Control (Andy Sneap C4 Technique)](docs/SNEAP-MULTIBAND-PALM-MUTE-THUMP.md): Post-cab 90–225 Hz dynamic compression keeping open chords full while clamping palm-mute cabinet boom, attack/release tuning, 4 scenes, and Tank-G/Black Box workflows.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
