@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Diezel Herbert 180W (Clean / Crunch / Lead + Mid-Cut Matrix) Routing Guide](docs/DIEZEL-HERBERT-MID-CUT-ROUTING.md): 3-channel Ch1/Ch2(-/+)/Ch3 voicing, programmable 520 Hz Mid-Cut sculpting, 180W Deep/Presence headroom, front-loaded G12K-100/V30 IR blends, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
