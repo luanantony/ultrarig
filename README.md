@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Tenor Guitar & Baritone Ukulele Electroacoustic Routing Guide](docs/TENOR-GUITAR-BARITONE-UKE-ROUTING.md): Medium-scale CGDA/GDAE/DGBE routing, compact parlor boxiness notching (180-255 Hz), Martin 0-18T / Koa IRs, and Jazz/Celtic/Indie electric scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
