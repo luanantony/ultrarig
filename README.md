@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Dynamic Spectral Resonance Suppressor & Auto-EQ Guide](docs/DYNAMIC-SPECTRAL-SUPPRESSOR.md): Adaptive Soothe2-style bandpass excess detection, zero-scoop transparent filtering, 4 kHz high-gain cab fizz polishing, stage feedback guarding, and Delta auditioning.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
