@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Hurdy-Gurdy (Vielle à Roue) Electroacoustic Multi-Channel Routing Guide](docs/HURDY-GURDY-VIELLE-ROUTING.md): Chanterelle/bourdon/trompette bus isolation, rosin-friction de-essing, ribbon/condenser IRs, 4 scenes (acoustic, folk-metal, film score, dub loop), and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
