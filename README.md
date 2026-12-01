@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Flamenco Guitar (`Blanca` Cypress + *Golpe* Percussive Tap) Routing Guide](docs/FLAMENCO-CYPRESS-GOLPE-ROUTING.md): Two-stage Golpe peak limiting + opto falseta leveling, 145–185 Hz cypress cavity notches, short compás reverb rules, KM184/U47 IRs, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
