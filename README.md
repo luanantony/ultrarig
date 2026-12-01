@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Mesa/Boogie Lone Star Classic (`10W/50W/100W` + Cascaded Drive) Routing Guide](docs/MESA-LONE-STAR-CLEAN-TWEED-LEAD.md): Ch1 Tweed clean + BB/EP Booster stacking, Ch2 cascaded Gain+Drive (Bass 28% pre-clip rule), 2x12 C90 Black Shadow IRs, dual Halo delays, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
