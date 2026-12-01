@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Weissenborn Hollow-Neck & Acoustic Lap Steel Routing Guide](docs/WEISSENBORN-HAWAIIAN-LAP-STEEL.md): Cavity anti-feedback filtering, studio mic IR blending, bar-slide dynamics, and Tank-G/Black Box presets for hollow-neck Koa Weissenborn and acoustic lap steel guitars.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
