@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Cajón, Congas & Bongos (Dual-Mic Kick/Snare & Skin Slap) Routing Guide](docs/CAJON-CONGA-HAND-PERC-ROUTING.md): Cajón Rear-Port vs. 180° inverted Front-Tapa alignment, 145–195 Hz & 580 Hz box notches, 8–14 ms slap limiting, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
