@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Parallel "New York Style" Compression for Clean Guitar, Acoustic & Bass](docs/PARALLEL-NY-COMP-GUITAR-BASS.md): Dry transient core + 12:1/20:1 fast-attack smash wing, NY Smile EQ (+100 Hz / +8 kHz), zero-latency phase lock, 4 scenes, and Tank-G/Black Box USB setups.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
