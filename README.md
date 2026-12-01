@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Sunn Model T (1st Gen Red Knob) & Parallel `6550` Doom Wall Routing Guide](docs/SUNN-MODEL-T-DOOM-ROUTING.md): Linked Brite/Normal channel blending, cranked 6550 phase-inverter saturation, Life Pedal/RAT/Green Russian fuzz stacking, 4x12 + 2x15 dual IR alignment, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
