@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Fender '65 Princeton Reverb (`6V6` Tube Sag & Studio Breakup) Routing Guide](docs/FENDER-PRINCETON-REVERB-65-ROUTING.md): Fixed-mid Blackface tone stack, 5AR4/6V6 sag (Bass roll-off when cranked), tube bias tremolo, 1x10 Jensen C10R vs. 1x12 Cannabis Rex IRs, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
