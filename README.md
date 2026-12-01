@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Bass Bi-Amp Sub-Crossover & Parallel Grit Routing Guide](docs/BASS-BIAMP-SUB-CROSSOVER-DISTORTION.md): 160 Hz Linkwitz-Riley clean-sub vs. driven-grit split, DI-to-Cab-IR micro-delay phase alignment, B7K/SVT/Octave Fuzz scenes, and Tank-B/Black Box workflows.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
