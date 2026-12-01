@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Fender Twin Reverb & Blackface AB763 Clean Amplifier Routing Guide](docs/FENDER-TWIN-BLACKFACE-ROUTING.md): Plate-driven 450 Hz mid-scoop tonestack, Normal vs. Vibrato channel phase/gain architecture, optical "Roach" LDR tremolo, 85W Silicon vs. 22W 5AR4 Deluxe sag, and Jensen/JBL scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
