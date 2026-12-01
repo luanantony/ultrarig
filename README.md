@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Surf Rock 6G15 Outboard Spring Drip & Bias Tremolo Routing Guide](docs/SURF-6G15-SPRING-DRIP-ROUTING.md): Pre-amp 6G15 spring tank "drip" placement, Dwell saturation, JBL D130F 2x15 IRs, tube bias tremolo, 4 surf/western scenes, and Tank-G/Black Box setups.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
