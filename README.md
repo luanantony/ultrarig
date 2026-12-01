@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Ampeg SVT-CL Classic 300W (`6x 6550`) + `8x10` Sealed Fridge Routing Guide](docs/AMPEG-SVT-CL-8X10-BASS-ROUTING.md): 5-position passive midrange selector (220 Hz–3 kHz), Ultra-Lo/Ultra-Hi rules, sealed 8x10 compression, Clean DI-to-IR phase alignment, 4 scenes, and Tank-B/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
