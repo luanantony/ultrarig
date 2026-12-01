@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Kalimba & Steel Tongue Drum Electroacoustic Routing Guide](docs/KALIMBA-TONGUE-DRUM-ROUTING.md): Cantilevered beam inharmonic clang taming (4.5-8.5 kHz), 0.4 ms thumbnail/mallet peak limiting, hollow shell cavity notching, and meditation/shimmer freeze scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
