@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [West-African Kora (21-String Bridge-Harp) Electroacoustic Routing Guide](docs/KORA-21-STRING-HARP-LUTE-ROUTING.md): Calabash Helmholtz feedback notches (120–160 Hz), cowhide/monofilament piezo smoothing, thumb-vs-index opto dynamics, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
