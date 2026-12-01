@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Chapman Stick & 10/12-String Touchboard Dual-Path Routing Guide](docs/CHAPMAN-STICK-TAP-ROUTING.md): TRS stereo Bass/Melody split routing, two-hand tap compression, fret-click taming, 4 dual-path scenes, and split Tank-B/Tank-G hardware presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
