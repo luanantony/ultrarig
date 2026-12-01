@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Guitarra Portuguesa (Lisboa & Coimbra Fado) Electroacoustic Routing Guide](docs/GUITARRA-PORTUGUESA-ROUTING.md): 12-string pear-body cavity notch filtration (240-340 Hz), artificial-nail (unhas) transient glare taming, Lisboa/Coimbra IRs, and Carlos Paredes / serenata scenes.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
