@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [EVH 5150 III Stealth / EL34 3-Channel Routing Guide](docs/EVH-5150III-STEALTH-ROUTING.md): 3-channel gain staging (Green/Blue/Red), EL34 vs. Stealth 6L6 voicing, pre-OD tightening, cab IR blends, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
