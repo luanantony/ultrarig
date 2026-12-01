@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Polyphonic Organ Synth & Attack-Slider Pads (`POG2 / B9` Style) Guide](docs/POG2-ORGAN-SWELL-ROUTING.md): 4-octave polyphonic drawbars (-2/-1/Dry/+1/+2), Attack envelope swell (0–280 ms), resonant LPF anti-aliasing + Detune, Leslie 122 vs. FRFR pipe organ routing, 4 scenes, and Tank-G/Black Box presets.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
