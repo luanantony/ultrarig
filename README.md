@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Post-Cab Tape Saturation & Console Preamp Warming Guide](docs/TAPE-SATURATION-CONSOLE-PREAMP-WARMING.md): Neve 1073 vs. API 312 transformer coloring, 15/30 ips tape head-bump & transient rounding, direct-console DI fuzz, 4 scenes, and Tank-G/Black Box workflows.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
