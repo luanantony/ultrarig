@@ -57,6 +57,10 @@ anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if yo
 Use "Send report to the developer…" on the control page, or [open an issue](../../issues) with the output of "Copy diagnostics".
 Pedal requests are welcome too.
 
+## Guides & Documentation
+
+- [Frippertronics & Sound-on-Sound Ambient Feedback Looping Guide](docs/FRIPPERTRONICS-SOUND-ON-SOUND-LOOPING.md): 5–11 s fading tape loops (75–88% regen), in-loop 165 Hz HPF / 3.5 kHz LPF mud guards, volume-swell/E-Bow entry, asymmetric L/R prime times, 4 scenes, and Tank-G/Black Box workflows.
+
 ## License
 
 UltraRig is free for **personal, non-commercial use** under the [PolyForm Strict License 1.0.0](LICENSE.md). You may not sell the firmware
